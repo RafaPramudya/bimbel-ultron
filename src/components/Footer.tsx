@@ -73,7 +73,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Programs & Coming Soon */}
+          {/* Programs & Registration */}
           <div>
             <h3 className="text-sm font-bold uppercase tracking-wider text-[#081C44]">
               Program &amp; Layanan
@@ -88,24 +88,10 @@ export default function Footer() {
               ))}
               <li className="pt-1">
                 <Link
-                  href="/biaya"
-                  className="inline-flex items-center gap-1.5 font-semibold text-[#0E3B82] hover:underline"
-                >
-                  <span>Daftar Biaya</span>
-                  <span className="rounded-md bg-[#FFB703]/25 px-2 py-0.5 text-[10px] font-bold text-[#B45309]">
-                    Soon
-                  </span>
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/pendaftaran"
                   className="inline-flex items-center gap-1.5 font-semibold text-[#0E3B82] hover:underline"
                 >
-                  <span>Pendaftaran Online</span>
-                  <span className="rounded-md bg-[#FFB703]/25 px-2 py-0.5 text-[10px] font-bold text-[#B45309]">
-                    Soon
-                  </span>
+                  <span>Pendaftaran Siswa Baru</span>
                 </Link>
               </li>
             </ul>
@@ -153,8 +139,8 @@ export default function Footer() {
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-slate-200/90 pt-6 text-xs text-slate-500 sm:flex-row">
           <p>© 2026 {ULTRON_BRAND.fullName}. Seluruh hak cipta dilindungi.</p>
           <div className="flex items-center gap-4">
-            <Link href="/biaya" className="hover:text-[#081C44]">
-              Daftar Biaya
+            <Link href="/founder" className="hover:text-[#081C44]">
+              Profil Founder
             </Link>
             <Link href="/pendaftaran" className="hover:text-[#081C44]">
               Pendaftaran

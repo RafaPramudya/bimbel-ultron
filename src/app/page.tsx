@@ -332,10 +332,10 @@ export default function HomePage() {
                     {ULTRON_BRAND.serviceForms} yang dirancang sesuai kebutuhan setiap peserta didik.
                   </p>
                   <Link
-                    href="/biaya"
+                    href="/pendaftaran"
                     className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0E3B82] transition-colors hover:text-[#D97706]"
                   >
-                    <span>Lihat Daftar Biaya (Coming Soon)</span>
+                    <span>Biaya Pendaftaran Hanya Rp 100.000 — Daftar Sekarang</span>
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 </div>
@@ -405,7 +405,7 @@ export default function HomePage() {
                       href="/pendaftaran"
                       className="inline-flex items-center gap-2 rounded-lg bg-ultron-gold px-5 py-2.5 text-xs font-bold text-[#081C44] transition-transform hover:-translate-y-0.5"
                     >
-                      <span>Pilih Program &amp; Mapel (Soon)</span>
+                      <span>Daftar Program &amp; Mapel</span>
                       <ArrowRight className="h-3.5 w-3.5" />
                     </Link>
                   </div>
@@ -609,7 +609,9 @@ export default function HomePage() {
                 Siap Melangkah Lebih Jauh Bersama ULTRON?
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
-                {ULTRON_BRAND.closingStatement}
+                {ULTRON_BRAND.closingStatement} Mulai perjalanan belajar ananda cukup dengan{" "}
+                <strong className="text-[#FFD000]">biaya pendaftaran Rp 100.000</strong>{" "}
+                — investasi kecil untuk pemahaman konsep yang kuat dan masa depan yang lebih cerah.
               </p>
             </ScrollReveal>
 
@@ -619,15 +621,17 @@ export default function HomePage() {
                   href="/pendaftaran"
                   className="inline-flex items-center justify-center gap-2 rounded-lg bg-ultron-gold px-7 py-3.5 text-sm font-bold text-[#081C44] shadow-sm transition-transform hover:-translate-y-0.5"
                 >
-                  <span>Pendaftaran (Coming Soon)</span>
+                  <span>Daftar Sekarang</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
-                <Link
-                  href="/biaya"
+                <a
+                  href={ULTRON_BRAND.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/35 bg-white/10 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/20"
                 >
-                  <span>Daftar Biaya (Coming Soon)</span>
-                </Link>
+                  <span>Hubungi via WhatsApp</span>
+                </a>
               </div>
             </ScrollReveal>
           </div>

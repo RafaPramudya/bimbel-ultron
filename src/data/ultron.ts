@@ -237,6 +237,19 @@ export const FOUNDER_PROFILE = {
   quote: "Bersama ULTRON, Raih Prestasi Setinggi Langit!",
 } as const;
 
+export const REGISTRATION_FEE = {
+  amount: "Rp 100.000",
+  note: "Sekali bayar untuk pendaftaran peserta didik baru",
+  headline: "Langkah Awal Kecil untuk Prestasi Besar Ananda",
+  persuasiveCopy:
+    "Investasi terbaik orang tua adalah mendampingi anak sejak awal dengan metode yang tepat. Hanya dengan biaya pendaftaran Rp 100.000 (sekali bayar), ananda sudah resmi bergabung bersama ULTRON Ultra Proton—mendapatkan pemetaan kemampuan awal, arahan pemilihan program terbaik, dan bimbingan penuh dari tutor berpengalaman.",
+  benefits: [
+    "Pemetaan awal kemampuan & target belajar peserta didik",
+    "Konsultasi pemilihan program (Reguler, Privat, Pengayaan, atau Persiapan Ujian)",
+    "Jadwal belajar fleksibel dengan dukungan tatap muka maupun daring",
+  ],
+} as const;
+
 export const REGISTRATION_PREVIEW_STEPS = [
   {
     title: "A. Data Peserta Didik",

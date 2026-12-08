@@ -12,8 +12,7 @@ const NAV_LINKS = [
   { label: "Tentang", href: "/#tentang" },
   { label: "Nilai Kami", href: "/#nilai" },
   { label: "Founder", href: "/founder" },
-  { label: "Daftar Biaya", href: "/biaya", badge: "Soon" },
-  { label: "Pendaftaran", href: "/pendaftaran", badge: "Soon" },
+  { label: "Pendaftaran", href: "/pendaftaran" },
 ];
 
 export default function Navbar() {
@@ -52,11 +51,6 @@ export default function Navbar() {
                 className="inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-semibold text-[#081C44] transition-colors hover:bg-[#F5F8FC] hover:text-[#0E3B82]"
               >
                 <span>{item.label}</span>
-                {item.badge && (
-                  <span className="rounded-md bg-[#FFB703]/20 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-[#B45309]">
-                    {item.badge}
-                  </span>
-                )}
               </Link>
             ))}
           </div>
@@ -118,11 +112,6 @@ export default function Navbar() {
                 className="flex items-center justify-between rounded-md px-3.5 py-2.5 text-sm font-semibold text-[#081C44] transition-colors hover:bg-[#F5F8FC]"
               >
                 <span>{item.label}</span>
-                {item.badge && (
-                  <span className="rounded-md bg-[#FFB703]/20 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-[#B45309]">
-                    Coming Soon
-                  </span>
-                )}
               </Link>
             ))}
           </div>
@@ -133,7 +122,7 @@ export default function Navbar() {
               onClick={() => setMobileOpen(false)}
               className="flex w-full items-center justify-center gap-2 rounded-lg bg-ultron-gold px-5 py-3 text-sm font-bold text-[#081C44] shadow-sm transition-transform active:scale-[0.99]"
             >
-              <span>Daftar Sekarang (Coming Soon)</span>
+              <span>Daftar Sekarang</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
