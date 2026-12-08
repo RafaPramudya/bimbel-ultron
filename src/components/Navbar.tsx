@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { label: "Program", href: "/#program" },
   { label: "Tentang", href: "/#tentang" },
   { label: "Nilai Kami", href: "/#nilai" },
+  { label: "Founder", href: "/founder" },
   { label: "Daftar Biaya", href: "/biaya", badge: "Soon" },
   { label: "Pendaftaran", href: "/pendaftaran", badge: "Soon" },
 ];

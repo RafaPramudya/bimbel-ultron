@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, CheckCircle2, ClipboardList, Clock } from "lucide-react";
+import { ArrowLeft, CheckCircle2, ClipboardList, Clock, Mail, MapPin, MessageCircle } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -87,10 +87,39 @@ export default function PendaftaranComingSoonPage() {
                 ))}
               </div>
 
+              {/* Direct WhatsApp Contact Box */}
+              <div className="mt-7 flex flex-col justify-between gap-4 rounded-lg border border-emerald-200 bg-emerald-50/75 p-5 sm:flex-row sm:items-center">
+                <div>
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-[#15803D]">
+                    Pendaftaran &amp; Konsultasi Langsung
+                  </p>
+                  <p className="mt-1 text-sm font-bold text-[#081C44]">
+                    Hubungi Narahubung Bimbel ULTRON ({ULTRON_BRAND.phoneDisplay})
+                  </p>
+                  <p className="mt-1 flex items-center gap-1.5 text-xs text-slate-600">
+                    <MapPin className="h-3.5 w-3.5 shrink-0 text-[#D97706]" />
+                    <span>{ULTRON_BRAND.address}</span>
+                  </p>
+                </div>
+                <a
+                  href={ULTRON_BRAND.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-[#16A34A] px-5 py-3 text-sm font-bold text-white shadow-sm transition-colors hover:bg-[#15803D]"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  <span>Hubungi via WhatsApp</span>
+                </a>
+              </div>
+
               <div className="mt-8 flex flex-col items-start justify-between gap-4 border-t border-slate-100 pt-6 sm:flex-row sm:items-center">
-                <p className="text-xs text-slate-500 sm:text-sm">
-                  Lokasi layanan: <strong className="text-[#081C44]">{ULTRON_BRAND.location}</strong>
-                </p>
+                <a
+                  href={`mailto:${ULTRON_BRAND.email}`}
+                  className="inline-flex items-center gap-1.5 text-xs text-slate-600 hover:text-[#0E3B82] sm:text-sm"
+                >
+                  <Mail className="h-4 w-4 text-[#D97706]" />
+                  <span>{ULTRON_BRAND.email}</span>
+                </a>
                 <div className="flex flex-wrap gap-3">
                   <Link
                     href="/biaya"

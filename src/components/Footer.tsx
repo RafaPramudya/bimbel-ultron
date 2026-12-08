@@ -65,6 +65,11 @@ export default function Footer() {
                   Nilai Utama &amp; Galeri
                 </Link>
               </li>
+              <li>
+                <Link href="/founder" className="transition-colors hover:text-[#0E3B82]">
+                  Profil Founder
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -114,19 +119,31 @@ export default function Footer() {
             <ul className="mt-4 space-y-3 text-sm text-slate-600">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#D97706]" />
-                <span>{ULTRON_BRAND.addressPlaceholder}</span>
+                <span>{ULTRON_BRAND.address}</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#D97706]" />
-                <span>{ULTRON_BRAND.whatsappPlaceholder}</span>
+                <a
+                  href={ULTRON_BRAND.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[#081C44] transition-colors hover:text-[#0E3B82] hover:underline"
+                >
+                  {ULTRON_BRAND.phoneDisplay}
+                </a>
               </li>
               <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#D97706]" />
-                <span>{ULTRON_BRAND.emailPlaceholder}</span>
+                <a
+                  href={`mailto:${ULTRON_BRAND.email}`}
+                  className="break-all transition-colors hover:text-[#0E3B82] hover:underline"
+                >
+                  {ULTRON_BRAND.email}
+                </a>
               </li>
               <li className="flex items-start gap-2.5">
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#D97706]" />
-                <span>{ULTRON_BRAND.hoursPlaceholder}</span>
+                <span>{ULTRON_BRAND.hours}</span>
               </li>
             </ul>
           </div>

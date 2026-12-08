@@ -31,11 +31,14 @@ export const ULTRON_BRAND = {
   serviceField: "Pendidikan nonformal dan bimbingan belajar",
   targetAudience: "SD, SMP, SMA/SMK & Umum",
   serviceForms: "Bimbingan kelompok, privat, pendampingan tugas, dan persiapan ujian",
-  location: "Bekasi, Jawa Barat",
-  addressPlaceholder: "[Alamat Lengkap Bimbel ULTRON, Bekasi]",
-  whatsappPlaceholder: "[Nomor WhatsApp ULTRON]",
-  emailPlaceholder: "[Email ULTRON]",
-  hoursPlaceholder: "Senin – Sabtu, 09.00 – 20.00 WIB",
+  location: "Bekasi Utara, Kota Bekasi",
+  address:
+    "Jl. Perwira Jaya No. 28, RT 03 / RW 12, Kel. Perwira, Kec. Bekasi Utara, Kota Bekasi",
+  phoneDisplay: "+62 859-7310-2970",
+  whatsappUrl:
+    "https://wa.me/6285973102970?text=Halo%20Bimbel%20ULTRON%20Ultra%20Proton%2C%20saya%20ingin%20bertanya%20mengenai%20pendaftaran%20siswa%20baru.",
+  email: "teguhbambangcpns2@gmail.com",
+  hours: "Senin – Sabtu, 09.00 – 20.00 WIB",
   closingStatement:
     "ULTRON Ultra Proton berkomitmen menjadi mitra belajar yang mendampingi setiap peserta didik untuk mengenali potensi, mengembangkan kemampuan, dan meraih masa depan yang lebih baik.",
 } as const;
@@ -85,8 +88,8 @@ export const PROGRAMS: ProgramItem[] = [
     subtitle: "SD • SMP • SMA/SMK",
     description:
       "Pendampingan materi pelajaran sesuai jenjang dan kebutuhan peserta didik secara konsisten.",
-    image: "/images/gallery/hero-kelas.jpg",
-    imageAlt: "Suasana kelas Bimbingan Reguler ULTRON bersama tutor di papan tulis",
+    image: "/images/gallery/program-reguler.jpg",
+    imageAlt: "Kelompok siswa SD belajar bersama tutor di kelas Bimbingan Reguler ULTRON",
     badge: "Kelompok Terarah",
   },
   {
@@ -95,8 +98,8 @@ export const PROGRAMS: ProgramItem[] = [
     subtitle: "Jadwal & Fokus Fleksibel",
     description:
       "Pembelajaran individual dengan jadwal dan fokus materi yang disepakati bersama siswa dan orang tua.",
-    image: "/images/gallery/latihan-papan.jpg",
-    imageAlt: "Pendampingan belajar individual bersama tutor ULTRON",
+    image: "/images/gallery/program-privat.jpg",
+    imageAlt: "Pendampingan belajar intensif bersama tutor di ruang kelas ULTRON",
     badge: "1-on-1 Fokus",
   },
   {
@@ -105,8 +108,8 @@ export const PROGRAMS: ProgramItem[] = [
     subtitle: "Pendalaman Konsep & Soal",
     description:
       "Pendalaman materi, latihan soal bertahap, dan pengembangan kemampuan akademik lebih lanjut.",
-    image: "/images/gallery/pembahasan-soal.jpg",
-    imageAlt: "Siswa berlatih mengerjakan soal pengayaan di papan tulis",
+    image: "/images/gallery/program-pengayaan.jpg",
+    imageAlt: "Siswa SMA fokus mengerjakan latihan soal pengayaan di kelas",
     badge: "Penguatan Materi",
   },
   {
@@ -115,8 +118,8 @@ export const PROGRAMS: ProgramItem[] = [
     subtitle: "Asesmen, Seleksi & Kompetisi",
     description:
       "Program latihan intensif dan pembahasan soal terarah untuk menghadapi ujian sekolah, asesmen, maupun seleksi.",
-    image: "/images/gallery/diskusi-kelas.jpg",
-    imageAlt: "Sesi persiapan ujian dan diskusi pembahasan soal di kelas",
+    image: "/images/gallery/program-ujian.jpg",
+    imageAlt: "Sesi kelas persiapan ujian dan pembinaan interaktif berbasis teknologi",
     badge: "Siap Asesmen",
   },
   {
@@ -125,8 +128,8 @@ export const PROGRAMS: ProgramItem[] = [
     subtitle: "Strategi & Evaluasi Berkala",
     description:
       "Pendampingan strategi belajar efektif, pengelolaan waktu, dan evaluasi perkembangan akademik siswa.",
-    image: "/images/gallery/konsultasi-kelas.jpg",
-    imageAlt: "Pendampingan siswa menyelesaikan soal di papan tulis bersama tutor",
+    image: "/images/gallery/program-konsultasi.jpg",
+    imageAlt: "Pendampingan diskusi strategi belajar siswa bersama tutor",
     badge: "Arah & Evaluasi",
   },
 ];
@@ -199,26 +202,40 @@ export const CORE_VALUES: CoreValueItem[] = [
 
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
-    src: "/images/gallery/latihan-papan.jpg",
-    alt: "Siswa mengerjakan soal kimia di papan tulis didampingi tutor",
-    caption: "Latihan Aktif di Papan Tulis",
+    src: "/images/gallery/galeri-kelas-sd.jpg",
+    alt: "Suasana belajar interaktif siswa jenjang SD bersama tutor ULTRON",
+    caption: "Belajar Interaktif Jenjang SD",
   },
   {
-    src: "/images/gallery/pembahasan-soal.jpg",
-    alt: "Siswa membahas lembar soal bersama tutor di kelas",
-    caption: "Pembahasan Soal Terarah",
+    src: "/images/gallery/galeri-latihan-sd.jpg",
+    alt: "Siswa fokus mengerjakan latihan soal Matematika secara mandiri",
+    caption: "Latihan Soal Mandiri",
   },
   {
-    src: "/images/gallery/diskusi-kelas.jpg",
-    alt: "Diskusi kelas kecil antara tutor dan siswa",
-    caption: "Kelas Kecil & Interaktif",
+    src: "/images/gallery/program-pengayaan.jpg",
+    alt: "Aktivitas belajar siswa jenjang SMA di ruang kelas",
+    caption: "Kelas Jenjang SMA",
   },
   {
-    src: "/images/gallery/praktik-kimia.jpg",
-    alt: "Siswa mempraktikkan penyelesaian soal stoikiometri di papan tulis",
-    caption: "Praktik Penyelesaian Soal",
+    src: "/images/gallery/program-ujian.jpg",
+    alt: "Pembelajaran daring berbasis teknologi melalui Google Meet bersama pengajar ULTRON",
+    caption: "Kelas Online Berbasis Teknologi",
   },
 ];
+
+export const FOUNDER_PROFILE = {
+  name: "R. Teguh Bambang Setyo Wibowo, S.Si., S.Pd., Gr., M.Pd.",
+  role: "Founder & Pembina Akademik",
+  image: "/images/founder-ultron.jpg",
+  credentials: [
+    "S.Si. (Sarjana Sains)",
+    "S.Pd. (Sarjana Pendidikan)",
+    "Gr. (Guru Profesional)",
+    "M.Pd. (Magister Pendidikan)",
+  ],
+  bio: "Berbekal latar belakang keilmuan sains murni dan pendidikan profesional hingga jenjang Magister Pendidikan, beliau mendirikan Bimbingan Belajar ULTRON Ultra Proton sebagai mitra belajar yang memadukan pendalaman konsep secara sistematis, penguatan karakter, serta pemanfaatan teknologi pembelajaran baik secara tatap muka maupun daring.",
+  quote: "Bersama ULTRON, Raih Prestasi Setinggi Langit!",
+} as const;
 
 export const REGISTRATION_PREVIEW_STEPS = [
   {
