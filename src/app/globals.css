@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #081c44;
+  --ultron-navy-deep: #081c44;
+  --ultron-navy-mid: #0e3b82;
+  --ultron-blue-electric: #1679c8;
+  --ultron-amber-text: #d97706;
+  --ultron-gold-start: #f59e0b;
+  --ultron-gold-mid: #ffb703;
+  --ultron-gold-end: #ffd000;
+  --ultron-surface: #f5f8fc;
+  --ultron-body: #475569;
+  --ultron-border: #e2e8f0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-handwriting: var(--font-caveat), cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.bg-ultron-navy {
+  background: linear-gradient(135deg, #081c44 0%, #0e3b82 55%, #1679c8 100%);
+}
+
+.bg-ultron-gold {
+  background: linear-gradient(135deg, #f59e0b 0%, #ffb703 55%, #ffd000 100%);
+}
+
+.bg-ultron-gold:hover {
+  background: linear-gradient(135deg, #e08a00 0%, #f59e0b 55%, #ffc400 100%);
+}
+
+.text-ultron-gradient {
+  background: linear-gradient(135deg, #d97706 0%, #f59e0b 55%, #eab308 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.font-handwriting {
+  font-family: var(--font-caveat), cursive;
+}
+
+/* Neo-Bimbel Modernistik Architectural Surfaces */
+.bg-neo-grid {
+  background-image:
+    linear-gradient(to right, rgba(8, 28, 68, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(8, 28, 68, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.bg-neo-dots {
+  background-image: radial-gradient(rgba(14, 59, 130, 0.12) 1.35px, transparent 1.35px);
+  background-size: 24px 24px;
+}
+
+.bg-neo-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(14, 59, 130, 0.065),
+    rgba(14, 59, 130, 0.065) 6px,
+    transparent 6px,
+    transparent 16px
+  );
+}
+
+.bg-neo-dark-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.075) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@keyframes proton-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) rotate(2deg);
+  }
+}
+
+@keyframes proton-float-alt {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, 7px, 0) rotate(-3deg);
+  }
+}
+
+@keyframes ultron-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-proton-drift {
+  animation: proton-drift 14s ease-in-out infinite;
+}
+
+.animate-proton-float-alt {
+  animation: proton-float-alt 10s ease-in-out infinite;
+}
+
+.animate-ultron-marquee {
+  display: flex;
+  width: max-content;
+  animation: ultron-marquee 28s linear infinite;
+}
+
+.animate-ultron-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-proton-drift,
+  .animate-proton-float-alt,
+  .animate-ultron-marquee {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
